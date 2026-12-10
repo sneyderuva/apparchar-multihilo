@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+apparchar_datos.json
+construir_log.txt
+ejecutable/
+build/
+dist/
+*.spec
